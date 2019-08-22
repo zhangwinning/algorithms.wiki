@@ -1,4 +1,3 @@
-### 1、堆
 #### 完全二叉树
 每一层要么是满的，要么是从左到右依次变满。
 
@@ -61,17 +60,19 @@ while(arr[index] > arr[parseInt((index - 1)/2)]) {}
 #### 堆排序的复杂度分析
 1. 时间复杂度
 
-    heapInsert是 O(logN), 也要进行 N 次，总共建堆的时间是 O(NlogN)。
+heapInsert是 O(logN), 也要进行 N 次，总共建堆的时间是 O(NlogN)。
 
-    heapify的最多是调整树的高度 O(logN)，而要进行 N 次，堆中所有元素调整完成时间复杂度是 O(NlogN)
-    
-    所以 堆排序的时间复杂度是 **O(NlogN)**
+heapify的最多是调整树的高度 O(logN)，而要进行 N 次，堆中所有元素调整完成时间复杂度是 O(NlogN)
 
-    在建堆的过程中，时间复杂度可以缩短成O(N)，但在 heapify 操作是不能改变的还是 O(NlogN)。所以时间复杂度还是 **O(NlogN)**
+所以 堆排序的时间复杂度是 **O(NlogN)**
+
+在建堆的过程中，时间复杂度可以缩短成O(N)，但在 heapify 操作是不能改变的还是 O(NlogN)。所以时间复杂度还是 **O(NlogN)**
    
 2. 空间复杂度
 
-排序过程中只用到了某些变量，比如 heapSize 、lc 、rc 因此空间复杂度是 O(1)
+排序过程中只用到了某些变量，比如 heapSize 、lc 、rc。
+
+因此空间复杂度是 **O(1)**。
 
 #### 大根堆
 [max-heap-code](https://github.com/zhangwinning/dataStructure/blob/master/zcy/heap/maxHeap.js)
@@ -92,5 +93,6 @@ while(arr[index] > arr[parseInt((index - 1)/2)]) {}
 ```
  这个数组中较大的 **N/2** 放在小根堆中，较小的 **N/2** 放到大根堆中，并且在放入的过程中，
  如果大小根堆的差值超过1，则通过弹出、加入的方式调整堆。
- 最后如果整个数据流吐出是奇数时，则把数据比较大的那个堆顶返回;偶数时，则返回两个堆顶元素的平均值
+
+ 最后如果整个数据流吐出是奇数时，则把数据比较大的那个堆顶返回;偶数时，则返回两个堆顶元素的平均值。
  
