@@ -5,20 +5,17 @@
 #### 堆
 而堆就是一棵完全二叉树。除了有完全二叉树的特性外，对于堆，任何一个节点为头的子树最大值为头节点自己。
 
+```
     9
    / \
   3   6
  / \
 1   2 
-  堆
+```
 
 #### 实现
 用数组结构实现。比如对于以下堆，存储的数组中是 [9,3,6,1,2]
-    9
-   / \
-  3   6
- / \
-1   2 
+
 
 对于 i 位置来说, 左孩子是2 * i+1，右孩子是2*i+2,父节点是 (i-1)/2
 
@@ -29,20 +26,20 @@
 2、对于新插入的位置 i，计算 i 的父亲 p = (i-1)/2，如果 arr[i] > arr[p], 交换 i、p 位置，把p的位置赋值给 i。
 3、循环执行2,直到 p === 0 或者 arr[i] <= arr[p] 跳出循环
 以下代码可以满足 p === 0 或者 arr[i] <= arr[p] 跳出循环的逻辑
-while(arr[index] > arr[parseInt((index - 1)/2)]) {
-
-}
+while(arr[index] > arr[parseInt((index - 1)/2)]) {}
 
 ```
 [heapInsert](https://github.com/zhangwinning/dataStructure/blob/master/zcy/heap/heapInsert.js)
 
 2. heapify
 场景: 比如对于堆 [5, 4, 1, 0, 3],弹出堆顶元素 5,把剩余的元素继续调整堆结构
+```
     5
    / \
   4   1
  / \
 0   3
+```
 伪代码:
 ```
 1、把堆顶元素记录下来，以备以后返回，然后把堆中最后一个元素覆盖堆顶，heapSize--。
@@ -63,7 +60,9 @@ while(arr[index] > arr[parseInt((index - 1)/2)]) {
 
 #### 堆排序的复杂度分析
 1. 时间复杂度
+
     heapInsert是 O(logN), 也要进行 N 次，总共建堆的时间是 O(NlogN)。
+
     heapify的最多是调整树的高度 O(logN)，而要进行 N 次，堆中所有元素调整完成时间复杂度是 O(NlogN)
     
     所以 堆排序的时间复杂度是 **O(NlogN)**
@@ -71,6 +70,7 @@ while(arr[index] > arr[parseInt((index - 1)/2)]) {
     在建堆的过程中，时间复杂度可以缩短成O(N)，但在 heapify 操作是不能改变的还是 O(NlogN)。所以时间复杂度还是 **O(NlogN)**
    
 2. 空间复杂度
+
 排序过程中只用到了某些变量，比如 heapSize 、lc 、rc 因此空间复杂度是 O(1)
 
 #### 大根堆
