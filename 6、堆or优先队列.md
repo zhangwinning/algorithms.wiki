@@ -81,7 +81,7 @@ heapify的最多是调整树的高度 O(logN)，而要进行 N 次，堆中所�
 [max-heap-code](https://github.com/zhangwinning/dataStructure/blob/master/zcy/heap/maxHeap.js)
 
 如图通过上面小根堆代码一次弹出堆顶元素，是依次变大的。
-![bitMap](https://github.com/zhangwinning/dataStructure/blob/master/assert/20190822170044.jpg)
+![bitMap](https://github.com/zhangwinning/dataStructure/blob/master/assert/20190822170044.jpg?raw=true)
 
 #### 获取中位数
 ```
