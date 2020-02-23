@@ -7,7 +7,6 @@
 * [二叉树](https://github.com/zhangwinning/algorithms/wiki/08.%E4%BA%8C%E5%8F%89%E6%A0%91)
 * [前缀树](https://github.com/zhangwinning/algorithms/wiki/09.%E5%89%8D%E7%BC%80%E6%A0%91)
 * [贪心算法](https://github.com/zhangwinning/algorithms/wiki/10.%E8%B4%AA%E5%BF%83%E7%AE%97%E6%B3%95)
-* []()
 ## 工程类算法
 * [一致性hash](https://github.com/zhangwinning/algorithms/wiki/01.%E4%B8%80%E8%87%B4%E6%80%A7hash)
 * [布隆过滤器](https://github.com/zhangwinning/algorithms/wiki/02.%E5%B8%83%E9%9A%86%E8%BF%87%E6%BB%A4%E5%99%A8)
