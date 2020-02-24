@@ -11,8 +11,9 @@
 * [一致性hash](https://github.com/zhangwinning/algorithms/wiki/01.%E4%B8%80%E8%87%B4%E6%80%A7hash)
 * [布隆过滤器](https://github.com/zhangwinning/algorithms/wiki/02.%E5%B8%83%E9%9A%86%E8%BF%87%E6%BB%A4%E5%99%A8)
 * [并查集](https://github.com/zhangwinning/algorithms/wiki/03.%E5%B9%B6%E6%9F%A5%E9%9B%86)
-* [skip list(跳表)]https://github.com/zhangwinning/algorithms/wiki/12.%E8%B7%B3%E8%A1%A8)
+* [skip list](https://github.com/zhangwinning/algorithms/wiki/12.%E8%B7%B3%E8%A1%A8)
 
 ## 分布式算法
 * [分布式算法](https://github.com/zhangwinning/algorithms/wiki/11.%E5%88%86%E5%B8%83%E5%BC%8F%E7%AE%97%E6%B3%95)
 ## Information
+
